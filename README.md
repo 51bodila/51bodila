@@ -1,0 +1,5 @@
+- 🔭 AI trader & builder: open-source AI trading agents and tools
+- 👯 I’m looking to collaborate on AI trading agents and quant tools
+- 🤔 I’m looking for help with trading data and backtests
+- 💬 Ask me about Claude Code, Codex, AI agents and trading
+- 📫 How to reach me: @51bodila (finance) and @0xCodila (AI) on X
